@@ -1,11 +1,7 @@
 #Welcome to wiki!
 
 ## python 分からないとこメモ
+* [[`List型`のスライス|]]
+* `except`の中で`raise`を読んだ時の`finally`の挙動
+  なぜ呼ばれるのか
 * Error と Exception の違い
-* List型のスライス
-```python
-l = ["A", "B", "C", "D", "E"]
-print(l[0:2])
-#=> ['A', 'B']
-# ﾅﾆｺﾚ...
-```
