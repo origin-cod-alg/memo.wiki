@@ -1,4 +1,6 @@
-## Install direnv from source(linux)
+## Install direnv from source for user(linux)
+管理者権限無しでdirenvをインストールする
+
 ### Outline
 概要
 > https://github.com/direnv/direnv#install
@@ -34,6 +36,7 @@ direnvをインストールする
 ```shell
 $ git clone https://github.com/direnv/direnv.git ~/.direnv
 $ cd ~/.direnv
+$ export DESTDIR=[アクセル権限があってpathが通ってる場所]
 $ make install
 ```
 
