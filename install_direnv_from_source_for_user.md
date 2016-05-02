@@ -17,7 +17,7 @@ make install
 
 ### Install golang(v1.6.2 2016/04/30)
 go言語をインストールする  
-実際ちゃんと動くかは知らんです(未動作確認)
+実際ちゃんと動くかは知らんです(動作未確認)
 ```shell
 $ git clone --branch release-branch.go1.4 --depth 1 https://github.com/golang/go.git [仮置きディレクトリ]/go1.4
 $ cd [仮置きディレクトリ]/go1.4/src
