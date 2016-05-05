@@ -36,7 +36,7 @@ direnvをインストールする
 ```shell
 $ git clone https://github.com/direnv/direnv.git ~/.direnv
 $ cd ~/.direnv
-$ export DESTDIR=[アクセル権限があってpathが通ってる場所]
+$ export DESTDIR=[アクセス権限があってpathが通ってる場所]
 $ make install
 ```
 
