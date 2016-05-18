@@ -8,7 +8,4 @@
 
 
 ## Processing
-* [[Processing_5.16]]
-* [[Processing_5.17]]
-* [[Processing_5.18]]
-
+右のサイドバーから課題を選んでください
